@@ -5,6 +5,8 @@
 </p>
 
 [![Listed on MCP Servers](https://img.shields.io/badge/MCP%20Servers-listed-0A7AEA)](https://mcpservers.org/servers/agentrenderapi-com) [![Glama](https://img.shields.io/badge/MCP-Glama-0A7CFF)](https://glama.ai/mcp/servers/corbinvachal48/agentrender-mcp) [![Listed on MCP ServerList](https://mcp-serverlist.com/api/badge/agentrender-mcp)](https://mcp-serverlist.com/mcp/agentrender-mcp) [![MCPRush grade](https://mcprush.com/badge/agentrender-mcp/card.svg)](https://mcprush.com/corbinvachal48/agentrender-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-corbinvachal48-agentrender-mcp-20e7af89/badge.svg)](https://www.tensorblock.co/mcp/servers/github-corbinvachal48-agentrender-mcp-20e7af89)
+
 
 **URL → screenshot, PDF, or structured extract for AI agents** via [MCP](https://modelcontextprotocol.io).
 
